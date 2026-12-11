@@ -138,6 +138,12 @@
    "note": "27/11/2026 · ໂອນເຂົ້າບັນຊີ LDB",
    "amount": 848000,
    "payId": "pmx70gg3t"
+  },
+  {
+   "label": "ຮັບຊຳລະ N:0054 · GO+MART1",
+   "note": "11/12/2026 · ໂອນເຂົ້າບັນຊີ LDB",
+   "amount": 1710000,
+   "payId": "pmxiyyxyi"
   }
  ],
  "asOf": "2026-09-29",
@@ -1041,7 +1047,7 @@
    "addr": "",
    "unit": "Pre-order & Trading",
    "note": "—",
-   "paid": 0,
+   "paid": 1710000,
    "items": [
     {
      "d": "lovezar สีบัว",
@@ -1091,6 +1097,14 @@
      "u": "",
      "p": 65000,
      "a": 65000
+    }
+   ],
+   "payments": [
+    {
+     "id": "pmxiyyxyi",
+     "date": "2026-12-11",
+     "amount": 1710000,
+     "note": "ໂອນເຂົ້າບັນຊີ LDB"
     }
    ]
   },
