@@ -1736,6 +1736,13 @@
    "unit": "Pre-order & Trading",
    "desc": "ซื้อสินค้าเข้า มินิหมาກ",
    "amount": 1300000
+  },
+  {
+   "date": "2026-12-20",
+   "type": "cogs",
+   "unit": "Pre-order & Trading",
+   "desc": "สินค้าจากไทย",
+   "amount": 830000
   }
  ]
 }
