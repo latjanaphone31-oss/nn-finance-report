@@ -1816,6 +1816,27 @@
    "unit": "Pre-order & Trading",
    "desc": "ค่าสินค้าและ แรงงาน",
    "amount": 1617000
+  },
+  {
+   "date": "2026-10-22",
+   "type": "opex",
+   "unit": "ອື່ນໆ",
+   "desc": "อาหารทีมงาน",
+   "amount": 500000
+  },
+  {
+   "date": "2026-10-23",
+   "type": "cogs",
+   "unit": "Pre-order & Trading",
+   "desc": "ค่าสินค้าจากโชคทวี",
+   "amount": 1117000
+  },
+  {
+   "date": "2026-12-28",
+   "type": "cogs",
+   "unit": "Pre-order & Trading",
+   "desc": "ค่าสินค้าจากโชคทวี",
+   "amount": 2152000
   }
  ]
 }
